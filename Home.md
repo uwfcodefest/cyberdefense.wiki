@@ -9,3 +9,5 @@ Learning outcomes for Cyber Defense:
 * 	Show students’ real life examples of ongoing cyber security threats.
 * 	Teach students about why cyber security is important.
 * 	To expand the student’s ideals of computer science field as a whole.
+
+Quick Links:

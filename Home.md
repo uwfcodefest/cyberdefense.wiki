@@ -1,1 +1,3 @@
-Welcome to the cyberdefense wiki!
+Welcome to Cyber Defense!
+
+This wiki contains information about our web page game that is built for kids between 7th and 12th grade. Our goal is to help younger generations learn about cyber security and get them involved in cyber security at an early age. Our web page game doesn’t specifically focus on one field of studying in particular, but instead our game focuses across several fields of study. We choose to have our game dive across the STEM fields of study. With our attempt of focusing across several fields of study, we are attempting to broaden the student’s horizons that play our web page game. 

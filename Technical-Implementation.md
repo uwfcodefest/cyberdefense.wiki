@@ -1,0 +1,1 @@
+What powers our application behind the scenes?

@@ -1,4 +1,4 @@
-1) Please visit our application game at: http://cyberdefense.xyz
+1) Please visit our application game at: http://uwfcodefest.com
 
 How to play:
 

@@ -11,4 +11,4 @@ Learning objectives for Cyber Defense:
 * 	To expand the student’s ideals of computer science field as a whole.
 
 Quick Links:
-* Cyber Defense Game: http://cyberdefense.xyz
+* Cyber Defense Game: http://uwfcodefest.com

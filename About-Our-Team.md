@@ -1,3 +1,5 @@
+We are a group of Computer Science, Computer Engineering and Finance students at the University of West Florida. We are participating in UWF Code Fest 2016 and are excited to be here, code and have a fun time!
+
 Ben Avellone  - Ben is a Senior Computer Engineering student at UWF who enjoys working on challenging and novel projects. In his spare time he likes to shred on guitar and design + build interesting circuits. He currently works as a freelance full-stack Web Developer and builds both consumer-facing and business-class websites. Some of his favorite technologies include React, Neo4J, Node.js and Docker.
 
 Bryan Shebeck - Bryan is a Junior Computer Information Systems student at the University of West Florida and will be graduating spring 2017. In his spare time he likes to play golf, watch all different sports, and hangout with his family in Pittsburgh, Pennsylvania.
